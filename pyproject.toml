@@ -1,0 +1,10 @@
+[project]
+name = "classbuild"
+version = "0.1.0"
+description = "Learning projects using LangChain and Gemini"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.3",
+    "python-dotenv>=1.2.4",
+]
